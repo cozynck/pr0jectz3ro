@@ -1,287 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Legal Notice & Privacy Policy — pr0jectz3ro</title>
-  <link rel="icon" type="image/webp" href="https://raw.githubusercontent.com/cozynck/pr0jectz3ro/main/assets/favicon.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    @font-face {
-      font-family: 'Cossette Texte';
-      src: url('/assets/fonts/CossetteTexte-Regular.woff2') format('woff2');
-      font-weight: 400;
-      font-style: normal;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: 'Cossette Texte';
-      src: url('/assets/fonts/CossetteTexte-Bold.woff2') format('woff2');
-      font-weight: 700;
-      font-style: normal;
-      font-display: swap;
-    }
-    body {
-      font-family: 'Cossette Texte', sans-serif;
-      background-color: #070707;
-      color: #EDEDED;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .font-orbitron {
-      font-family: 'Orbitron', sans-serif;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal | pr0jectz3ro</title>
+<meta name="description" content="Imprint, privacy policy and terms of use for pr0jectz3ro.">
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="https://raw.githubusercontent.com/cozynck/pr0jectz3ro/main/assets/favicon.webp">
+<style>
+@font-face { font-family: 'Cossette Texte'; src: url('/assets/fonts/CossetteTexte-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Cossette Texte'; src: url('/assets/fonts/CossetteTexte-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+:root { color-scheme: dark; }
+body { margin: 0; min-height: 100dvh; background: #070707; color: oklch(0.9 0.005 260); font: 16px/1.6 'Cossette Texte', system-ui, sans-serif; }
+header, main, footer { padding: 16px 24px; }
+header a { display: inline-flex; align-items: center; min-height: 44px; font: 700 1.1rem Orbitron, system-ui, sans-serif; color: oklch(0.97 0 0); text-decoration: none; }
+h1, h2 { font-family: Orbitron, system-ui, sans-serif; color: oklch(0.97 0 0); line-height: 1.3; text-wrap: balance; }
+h1 { font-size: 1.6rem; margin: 0 0 16px; }
+h2 { font-size: 1.05rem; margin: 0 0 8px; }
+section { border-top: 1px solid rgb(255 255 255 / .1); padding: 16px 0; }
+p, li { max-width: 80ch; overflow-wrap: anywhere; text-wrap: pretty; }
+a { color: #FF9800; }
+a:focus-visible { outline: 2px solid #FF9800; outline-offset: 2px; }
+footer { border-top: 1px solid rgb(255 255 255 / .1); color: oklch(0.72 0.01 260); }
+.doc { display: grid; grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr); gap: 0 48px; align-items: start; }
+.doc nav { display: block; position: sticky; top: 16px; }
+.doc nav ol { margin: 0; padding-left: 1.5rem; }
+.doc nav a { display: inline-block; min-height: 32px; }
+@media (max-width: 720px) { .doc { grid-template-columns: minmax(0, 1fr); } .doc nav { position: static; } }
+</style>
 </head>
-<body class="min-h-screen flex flex-col justify-between selection:bg-white/20 selection:text-white relative overflow-x-hidden">
-  <div class="fixed inset-0 pointer-events-none z-0">
-    <div class="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[min(700px,100vw)] h-[350px] bg-white/[0.03] blur-[140px] rounded-full"></div>
-  </div>
-
-  <!-- Header: Pinned to top-left corner, brand text with simple text return button directly beneath it -->
-  <header class="w-full relative z-10 pt-safe">
-    <div class="w-full px-6 sm:px-10 lg:px-16 pt-8 pb-4 flex flex-col items-start gap-1">
-      <a href="/" class="font-orbitron font-bold tracking-wider text-base sm:text-lg text-white hover:opacity-80 active:opacity-60 transition uppercase py-0.5">
-        pr0jectz3ro
-      </a>
-      <a id="backBtn" href="/" class="text-xs text-white/40 hover:text-white active:opacity-60 transition font-mono uppercase tracking-wider py-1 touch-manipulation inline-flex items-center gap-1.5">
-        <span>←</span>
-        <span>Return</span>
-      </a>
-    </div>
-  </header>
-
-  <!-- Fluid layout adapting to all screen widths (sm, md, lg, xl, 2xl) -->
-  <main class="w-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-6 sm:py-10 flex-grow relative z-10">
-    <div class="mb-8 sm:mb-12">
-      <p class="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-white/40 mb-2">Statutory Disclosure & Privacy Regulations</p>
-      <h1 class="font-orbitron text-2xl sm:text-4xl md:text-5xl font-bold tracking-wider uppercase text-white leading-tight break-words">
-        Legal Notice & Privacy
-      </h1>
-      <p class="text-xs sm:text-sm text-white/40 mt-2 leading-relaxed">Compliance under Austrian ECG (§ 5), Mediengesetz (§ 25), TKG 2021 (§ 165), and EU GDPR (DSGVO)</p>
-    </div>
-
-    <div class="space-y-8 sm:space-y-12 text-xs sm:text-sm md:text-base text-white/80 leading-relaxed">
-      
-      <!-- Section 1: Media Owner & Imprint -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">01. Operator & Media Owner</h2>
-        <div class="bg-white/[0.02] border border-white/5 rounded-xl p-4 sm:p-6 space-y-2">
-          <p class="font-bold text-white text-base sm:text-lg">Niklas Außerwöger</p>
-          <p class="text-white/70">4040 Linz, Austria</p>
-          <p class="text-[11px] sm:text-xs text-white/40 pt-2 font-mono">Independent Creator • Non-Commercial Project Maintenance</p>
-        </div>
-        <p class="text-xs sm:text-sm text-white/40 mt-3">
-          Statutory disclosure according to § 5 of the Austrian E-Commerce Act (ECG) and § 25 of the Austrian Media Act (Mediengesetz).
-        </p>
-        <div class="mt-4 p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.01]">
-          <p class="text-[11px] sm:text-xs md:text-sm font-bold text-white/90 uppercase tracking-wider mb-1">Editorial Direction / Blattlinie (§ 25 Abs. 4 MedienG)</p>
-          <p class="text-xs sm:text-sm text-white/70 italic break-words">
-            "You can achieve anything you just have to start from zero"
-          </p>
-          <p class="text-xs sm:text-sm text-white/50 mt-1">
-            pr0jectz3ro serves as a digital hub to connect people and their technical and creative projects, providing free automation tools and community spaces.
-          </p>
-        </div>
-      </section>
-
-      <!-- Section 2: Contact -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">02. Direct Contact</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div class="p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.02]">
-            <p class="text-[10px] sm:text-xs text-white/40 uppercase tracking-wider mb-1">Email</p>
-            <a href="mailto:niklas.ausserwoeger@gmail.com" class="text-white font-mono text-xs sm:text-sm hover:underline underline-offset-4 break-all active:opacity-70 py-1 inline-block touch-manipulation">
-              niklas.ausserwoeger@gmail.com
-            </a>
-          </div>
-          <div class="p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.02]">
-            <p class="text-[10px] sm:text-xs text-white/40 uppercase tracking-wider mb-1">Phone</p>
-            <a href="tel:+4367761415909" class="text-white font-mono text-xs sm:text-sm hover:underline underline-offset-4 active:opacity-70 py-1 inline-block touch-manipulation">
-              +43 677 61415909
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 3: Project Nature & Voluntary Support -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">03. Project Nature & Voluntary Support</h2>
-        <p class="text-white/70 mb-3">
-          pr0jectz3ro is an independent, non-commercial community platform and utility ecosystem. All web tools, bot commands, and community resources are free to use.
-        </p>
-        <p class="text-white/70">
-          Voluntary tips or support received via third-party providers (including PayPal, Ko-fi, or planned Patreon campaigns) serve solely to subsidize server hardware hosting costs, electricity, and domain registrations. They do not constitute commercial sales, business revenue, or contractual payment for services.
-        </p>
-      </section>
-
-      <!-- Section 4: Hosting, CDN & Asset Delivery -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">04. Hosting, CDN & Asset Delivery</h2>
-        <div class="space-y-3">
-          <p class="text-white/70">
-            <strong>Static Hosting:</strong> This site is hosted via GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA) through routing under thataustrianone.eu.
-          </p>
-          <p class="text-white/70">
-            <strong>Reverse Proxy & DDoS Protection:</strong> Edge security, SSL/TLS termination, and performance caching are provided by Cloudflare (Cloudflare Inc., 101 Townsend St, San Francisco, CA 94107, USA). Cloudflare processes technical metadata (such as IP addresses, system configurations, and request headers) strictly to maintain service security and availability under Art. 6(1)(f) GDPR.
-          </p>
-          <p class="text-white/70">
-            <strong>Web Fonts:</strong> System typography is transitioning to local/GitHub asset hosting, maintaining a fallback connection to Google Fonts CDN (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). When the fallback triggers, your browser establishes a direct connection to Google servers, transmitting your IP address and client user-agent string under Art. 6(1)(f) GDPR for consistent visual rendering.
-          </p>
-        </div>
-      </section>
-
-      <!-- Section 5: Browser Storage & Telemetry -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">05. Browser Storage & Telemetry</h2>
-        <div class="space-y-3">
-          <p class="text-white/70">
-            <strong>Functional Cookies & Preferences:</strong> In accordance with § 165 Abs. 3 TKG 2021, this portal stores strictly necessary first-party cookies and local storage tokens solely to persist client configuration preferences (such as selected interface language). No tracking, behavioural profiling, or cross-domain identifier cookies are deployed.
-          </p>
-          <p class="text-white/70">
-            <strong>Web Analytics:</strong> Google Analytics is utilized in a privacy-compliant mode solely to record visitor numbers and functional interaction volume. IP addresses are masked and truncated immediately upon reception. Stored telemetry is pseudonymized and is never shared, marketed, or cross-referenced with third-party tracking databases.
-          </p>
-        </div>
-      </section>
-
-      <!-- Section 6: Discord Automation & Bot Architecture -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">06. Discord Bots & Data Processing Architecture</h2>
-        <p class="text-white/70 mb-4">
-          Our community platform operates on servers provided by Discord Inc. (444 De Haro Street, Suite 51, San Francisco, CA 94107, USA). Interactive bots servicing the community are executed locally on a private dedicated home server located in Austria, communicating exclusively over encrypted TLS connections via the official Discord Gateway API.
-        </p>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div class="p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.02] space-y-2">
-            <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Inactivity Monitoring (<span style="color: #FF9800;">@Member Bot</span>)</p>
-            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
-              Processes public Discord User IDs and message activity timestamps solely to identify inactive members and automate role adjustments under Art. 6(1)(f) GDPR. Data is maintained strictly in volatile runtime structures or memory and is automatically deleted whenever a member leaves the server.
-            </p>
-          </div>
-
-          <div class="p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.02] space-y-2">
-            <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Role Management & Modals (<span style="color: #FF9800;">@Role Bot</span>)</p>
-            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
-              Handles role assignments and interactive commands. The <code class="text-white/90">/verify</code> system applies a single-attempt captcha challenge to block automated bots[cite: 1]. Cooldown timers, verification failure lockouts (1 hour), and global anti-spam limits (2.5 seconds) exist strictly in RAM and are wiped automatically on bot restart. Verification failure logs and <code class="text-white/90">/beta apply</code> modal submissions (name, motivation, rule acceptance) are sent exclusively as text messages into private staff channels on Discord for administrative review[cite: 1].
-            </p>
-          </div>
-
-          <div class="p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.02] space-y-2">
-            <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Age Bracket Assignment (/age via <span style="color: #FF9800;">@Role Bot</span>)</p>
-            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
-              To safeguard minors and enforce channel gating, selecting an age bracket is mandatory[cite: 1]. The raw numerical age entered via <code class="text-white/90">/age</code> is evaluated ephemerally in RAM, assigns the designated bracket role, and is immediately overwritten and discarded[cite: 1]. No record of the exact numerical value is stored or logged.
-            </p>
-          </div>
-
-          <div class="p-4 sm:p-6 rounded-xl border border-white/5 bg-white/[0.02] space-y-2">
-            <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Birthday Lookups (<span style="color: #FF9800;">@Birthday Bot</span>)</p>
-            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
-              Sharing birth dates in the <code class="text-white/90">#birthdays</code> channel is entirely voluntary. The Birthday Bot references a public Google Docs index to return matching query results via <code class="text-white/90">/birthday</code>[cite: 1]. Stored dates are synchronized and purged via daily batch maintenance runs at 00:05.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 7: Special Category Data (GDPR Art. 9) -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10 space-y-3">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">07. Special Category Data & Controlled Access (Art. 9 GDPR)</h2>
-        <p class="text-white/70">
-          Certain optional community areas involve special category personal data pursuant to Art. 9(1) GDPR:
-        </p>
-        <ul class="list-disc list-inside text-xs sm:text-sm text-white/60 space-y-2 pl-1">
-          <li>
-            <strong>Identity & Orientation Roles:</strong> Self-assignment commands (<code class="text-white/90">/sexuality</code>, <code class="text-white/90">/gender</code>, <code class="text-white/90">/pronouns</code>) and participation in LGBTQ+ channels operate exclusively on voluntary explicit consent (Art. 9(2)(a) GDPR)[cite: 1]. Role choices trigger public channel notices as outlined in server update documentation and remain confined within Discord.
-          </li>
-          <li>
-            <strong>Mental Health Category:</strong> Access to <code class="text-white/90">#mental-health</code> channels requires explicit opt-in acceptance of community rules to obtain the <code class="text-white/90">@mentalhealth</code> role. Interactions stay strictly within private category permissions.
-          </li>
-          <li>
-            <strong>Adult / NSFW Category:</strong> Gated through a dual-security check requiring Discord native age-gated flags combined with manual administrator/moderator human verification.
-          </li>
-        </ul>
-        <p class="text-xs sm:text-sm text-white/50 pt-2">
-          User-uploaded media across all server channels (including images, video clips, and news) remains entirely within Discord's closed infrastructure and is never scraped, mirrored, or republished onto public websites.
-        </p>
-      </section>
-
-      <!-- Section 8: Rights & Audit Trails -->
-      <section class="border-b border-white/10 pb-6 sm:pb-10 space-y-3">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">08. Data Retention, Audit Trails & Subject Rights</h2>
-        <p class="text-white/70">
-          Automated batch routines run daily at <strong>00:05</strong> to synchronize records and clear tracking references for members who left the server. Historical operational messages and bot notices generated in private staff channels are retained solely for internal moderation audits under Art. 6(1)(f) GDPR.
-        </p>
-        <p class="text-white/70">
-          Under the EU General Data Protection Regulation, you have the right to access (Art. 15), rectify (Art. 16), erase (Art. 17), and restrict or object to the processing of your data (Art. 18 & 21). You can execute these rights at any time by contacting:
-        </p>
-        <div class="p-3 sm:p-4 bg-white/[0.02] border border-white/5 rounded-lg text-xs sm:text-sm font-mono text-white/80 break-all inline-block">
-          Email: <a href="mailto:niklas.ausserwoeger@gmail.com" class="underline underline-offset-4 active:opacity-70">niklas.ausserwoeger@gmail.com</a>
-        </div>
-        <p class="text-xs sm:text-sm text-white/50 pt-1">
-          Complaints regarding privacy handling may also be submitted directly to the Austrian Data Protection Authority:
-          <br>
-          <strong>Österreichische Datenschutzbehörde</strong>, Barichgasse 40–42, 1030 Vienna, Austria.
-        </p>
-      </section>
-
-      <!-- Section 9: Liability & Copyright -->
-      <section class="space-y-4 text-xs sm:text-sm text-white/60">
-        <h2 class="font-orbitron text-[11px] sm:text-xs md:text-sm tracking-wider uppercase text-white/50 mb-3">09. Disclaimers & Copyright</h2>
-        <div>
-          <h3 class="font-bold text-white/80 uppercase text-[11px] sm:text-xs tracking-wider mb-1">Content & External Link Liability</h3>
-          <p>
-            Contents on this platform are compiled with care. We assume no liability for the accuracy, completeness, or ongoing uptime of external linked third-party websites (§ 17 Austrian ECG). The operators of external web properties bear sole responsibility for their content.
-          </p>
-        </div>
-        <div>
-          <h3 class="font-bold text-white/80 uppercase text-[11px] sm:text-xs tracking-wider mb-1">Copyright (UrhG)</h3>
-          <p>
-            All custom graphics, website layouts, bot scripts, and authored text components are protected by Austrian copyright law. Any reproduction, modification, distribution, or exploitation outside statutory boundaries requires prior written approval from the operator.
-          </p>
-        </div>
-      </section>
-
-    </div>
-  </main>
-
-  <footer class="w-full pb-8 pt-6 text-center relative z-10 px-6">
-    <div class="inline-flex flex-wrap justify-center items-center gap-1.5 text-xs text-white/40">
-      <a href="/legal/" class="text-white transition underline-offset-4 underline active:opacity-70">
-        &copy; 2026 pr0jectz3ro
-      </a>
-      <span>-</span>
-      <span>powered by</span>
-      <a href="https://thataustrianone.eu/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition underline-offset-4 hover:underline active:opacity-70">
-        thataustrianone.eu
-      </a>
-    </div>
-  </footer>
-
-  <script>
-    (async function initNavigation() {
-      const backBtn = document.getElementById('backBtn');
-      const urlParams = new URLSearchParams(window.location.search);
-      const fromParam = urlParams.get('from');
-
-      try {
-        const response = await fetch('routes.json');
-        if (!response.ok) throw new Error('Routes not found');
-        const routes = await response.json();
-
-        if (fromParam && routes[fromParam]) {
-          backBtn.href = routes[fromParam];
-        } else if (fromParam && fromParam.startsWith('/')) {
-          backBtn.href = fromParam;
-        } else {
-          backBtn.href = routes['home'] || '/';
-        }
-      } catch (err) {
-        if (fromParam && fromParam.startsWith('/')) {
-          backBtn.href = fromParam;
-        }
-      }
-    })();
-  </script>
+<body>
+<header><a href="/">pr0jectz3ro</a></header>
+<main>
+<h1>Legal, privacy and terms of use</h1>
+<div class="doc">
+<nav aria-label="Sections"><ol><li><a href="#s1">Who we are</a></li><li><a href="#s2">Acceptance</a></li><li><a href="#s3">The Services</a></li><li><a href="#s4">Accounts</a></li><li><a href="#s5">Acceptable use</a></li><li><a href="#s6">User content</a></li><li><a href="#s7">Privacy</a></li><li><a href="#s8">Intellectual property</a></li><li><a href="#s9">Games on third-party platforms</a></li><li><a href="#s10">Warranties and liability</a></li><li><a href="#s11">Termination</a></li><li><a href="#s12">Changes to these Terms</a></li><li><a href="#s13">Governing law and disputes</a></li><li><a href="#s14">General</a></li><li><a href="#s15">Contact</a></li></ol></nav>
+<div>
+<section id="s1"><h2>1. Who we are</h2>
+    <p>These Terms of Use ("Terms") apply to all apps, games, websites and online services operated by Niklas Außerwöger, Im Holzgrund 39, 4048 Puchenau, Austria ("we", "us"), including the TXAO account where offered (together, the "Services"). Contact: see <a href="#s15">section 15</a>.</p>
+    <p>The operator details in this section are the imprint (Impressum) for all our websites.</p>
+  </section>
+  <section id="s2"><h2>2. Acceptance</h2>
+    <p>By using a Service, creating an account, or ticking the acceptance box at sign-up, you agree to these Terms. If you do not agree, do not use the Service. The tick box is shown when you create a TXAO account.</p>
+    <p>You must be at least 14 years old to create an account on your own. If you are under 14, a parent or guardian must agree on your behalf, by ticking the confirmation box at sign-up. We ask for this confirmation and store it, but we cannot verify it.</p>
+    <p>We store the time and version of the Terms you accepted, so we can show what you agreed to.</p>
+  </section>
+  <section id="s3"><h2>3. The Services</h2>
+    <p>These Terms cover the websites txao.eu, thataustrianone.eu, pr0jectz3ro.eu and craftify-mc.eu, all their subdomains, and the apps and services listed below, including the TXAO account.</p>
+    <p><strong>Works offline, no account, no data sent to us:</strong> Calculator, Heads Up, Part Joiner, Bass Boost, Standby, Metronome, Camp Guide, Files, Browser, PDF (offline use).</p>
+    <p><strong>Syncs through the TXAO account to the user's own sync server:</strong> Notes, Calendar, Authenticator, Gallery, Cards, Sticker Maker, Music, Diary, Timeline, Contacts, Nudge, Inventory, Telephone (contacts sync), PDF (optional sync), Analytics (when published).</p>
+    <p><strong>Accounts and public content, see sections 6 and 7:</strong> Messenger. Its public feed and public servers are stored in plain text on our servers, and anyone can read them. Direct messages are stored on our servers end-to-end encrypted, so we cannot read them. Profile data is stored on our servers. Messenger Next is the Android app for the same service, on the same servers, under the same Terms.</p>
+    <p><strong>Clock</strong> also syncs through the TXAO account to the user's own sync server.</p>
+    <p>linzwise.link has its own privacy policy and terms of use, and these Terms do not apply to it.</p>
+  </section>
+  <section id="s4"><h2>4. Accounts</h2>
+    <p>You must give accurate information and keep your login details secret. You are responsible for all activity under your sign-in.</p>
+    <p>You can delete your account and its stored data yourself. In the TXAO account, go to Data, choose "Delete account for good", type your username, then confirm with your password. Deletion is permanent. Your sync server and the data on it are not affected, because they are yours.</p>
+  </section>
+  <section id="s5"><h2>5. Acceptable use</h2>
+    <p>Use the Services only for lawful purposes. In particular, you must not:</p>
+    <ul>
+      <li>impersonate another person or organisation. Fan accounts and parody accounts are allowed if they are clearly labelled as such;</li>
+      <li>run scams or send spam, including unsolicited bulk messages or posts;</li>
+      <li>post hate speech, meaning attacks on people because of their race, religion, ethnicity, nationality, sex, sexual orientation, disability or similar characteristics, or racist content;</li>
+      <li>harass or threaten anyone, including threats of violence;</li>
+      <li>post or share illegal content, including sexual content involving minors;</li>
+      <li>attack, overload, scan or try to gain unauthorised access to any Service, server or sync server.</li>
+    </ul>
+    <p>Criticism of politicians, public figures and institutions is allowed, including sharp or joking criticism, as long as it is not one of the prohibited things above.</p>
+    <p>If you break these rules, we may remove content, suspend or close your account (see section 11). You can report content as described in section 6.</p>
+  </section>
+  <section id="s6"><h2>6. User content</h2>
+    <p>Some Services let you post public content, such as the Messenger feed. Public content is not end-to-end encrypted and is stored in plain text on our servers, so anyone can read it. Private messages are end-to-end encrypted, and we cannot read them.</p>
+    <p>You keep ownership of what you post, including art, music and other creative work. You give us a non-exclusive licence to host, display and distribute it inside the Services, for as long as the post exists. Deleting a post ends the licence. Copies in backups may remain until the backup is overwritten in the normal cycle. You accept this when you post.</p>
+    <p>For text posted on public feeds, you also give us a licence to quote it on other TXAO services. We claim no ownership of your text.</p>
+    <p>If you want a quote of your post removed from another TXAO service, email us (see <a href="#s15">section 15</a>) from the address linked to your account, with proof that you wrote the post. We will remove the quote within 14 days of receiving the request.</p>
+    <p>You can report a public post in the app using the report option, choosing a reason. A report sends the reported post and your reason to the operator, and nothing else from your chats. Reports are deleted within 30 days at the latest.</p>
+    <p>We may remove content that breaks these Terms or the law, and we act on reports as soon as we reasonably can.</p>
+  </section>
+  <section id="s7"><h2>7. Privacy</h2>
+    <p><strong>Who is responsible.</strong> The operator named in section 1 is responsible for personal data processed through the Services. Contact details are in section 15.</p>
+    <p><strong>What we collect and why.</strong></p>
+    <ul>
+      <li><strong>Account (TXAO account):</strong> username, e-mail addresses (up to three for sign-in and two for recovery), display name, optional sync server address and profile picture, a password stored only as a salted hash, optional two-factor secret and recovery codes, the devices and apps signed in, security events (sign-ins, password and e-mail changes, apps given access; no IP address), creation time, and the time and version of the terms you accepted. Used to sign you in, confirm it is you, send mail, reset passwords, show security activity and keep the account working. Legal basis: contract (Art. 6(1)(b) GDPR), and legitimate interest in security (Art. 6(1)(f)).</li>
+      <li><strong>Sync data:</strong> your contacts, notes and app data are stored on the sync server you choose. We do not receive, read or store them. Legal basis: none needed by us, as we do not process them.</li>
+      <li><strong>Messenger:</strong> public feed posts and public server content are stored in plain text on our servers. Private messages are stored end-to-end encrypted, which we cannot read. Profile data is stored on our servers. Legal basis: contract.</li>
+      <li><strong>Reports:</strong> when you report a public post, the post and your stated reason go to the operator. Nothing else from your chats. Reports are deleted within 30 days at the latest.</li>
+      <li><strong>Analytics:</strong> anonymous, combined numbers only, such as visitors at the same time and general country. No IP addresses, device fingerprints or personal data. It runs on our own server, with no third-party analytics. Some older pages still use Google Analytics. It sets cookies and sends visit data to Google until those pages are replaced, which is planned by the end of March 2027. The pages that use it show this in their cookie banner.</li>
+      <li><strong>Server logs:</strong> the web server may keep technical access logs, such as IP address and time of request, for security and operation. Legal basis: legitimate interest (Art. 6(1)(f)).</li>
+    </ul>
+    <p><strong>What we do not do.</strong> We do not sell personal data, run advertising, use tracking cookies, or read your end-to-end encrypted content. The txao.eu website sets no cookies and loads nothing from other sites.</p>
+    <p><strong>Who receives data.</strong> <strong>Cloudflare</strong> provides DNS, website protection and the secure tunnel to our server. <strong>Hostinger</strong> is where our domains are registered. Our servers are hardware we own and control. <strong>Proton</strong> sends our account e-mail. Cloudflare's privacy policy describes how it processes data, including any transfers outside the EU/EEA.</p>
+    <p><strong>How long we keep it.</strong> Account data lasts while the account exists and is deleted when you delete the account. Security events are kept for 90 days at most, with the newest 200 events. Reports are kept for 30 days at most. Backups are kept up to 30 days and are then overwritten. Our disks are mirrored, so your data is stored on more than one disk.</p>
+    <p><strong>Your rights.</strong> You can ask for access to your data, correction, erasure, restriction, portability and objection. Most can be done yourself: you can see and export your data in your account, and delete the account under Data. For anything else, contact us using section 15. We reply within one month, as the GDPR requires.</p>
+    <p><strong>Children.</strong> Users must be 14 or older, or have a parent's or guardian's consent (section 2). We do not knowingly collect data from younger children without that consent.</p>
+    <p><strong>Complaints.</strong> You may complain to the Austrian data protection authority, the Datenschutzbehörde (dsb.gv.at).</p>
+    <p>For TXAO, your sync data (contacts, notes and app data) is stored only on the sync server you choose and run. We do not receive, read or store it, and the TXAO website reads it through your own server. Your sync server password and personal info are end-to-end encrypted with a key that only your password (or a recovery code) can unlock. If you lose both, that data cannot be recovered.</p>
+    <p>Our account server stores your username and e-mail addresses encrypted, your password only as a hash, and records such as creation time and terms acceptance. The server can read the e-mail addresses and display name, because it needs them to send you mail and sign you in.</p>
+    <p>You are responsible for securing and backing up your own sync server. Backup features in our software are offered as they are.</p>
+  </section>
+  <section id="s8"><h2>8. Intellectual property</h2>
+    <p>The Services, including their code, design, names and logos, belong to us, except third-party components listed below. The name TXAO and its logo are our brand. TXAO is not a registered trademark. The TM mark shows our claim to the name.</p>
+    <p>Your own content (section 6) remains yours.</p>
+    <p>Our apps and their source code are not open source. All rights are reserved. You may not copy, change, redistribute or use them as a basis for another product without our written permission. You can ask for permission through the contact details in <a href="#s15">section 15</a>. If permission is granted, you must credit the TXAO apps you used, as the permission states.</p>
+    <p>Third-party components are used under their own licences: the Orbitron font under the SIL Open Font License 1.1, and the icons under the Apache License 2.0. Other third-party fonts are also used, each under its own licence.</p>
+  </section>
+  <section id="s9"><h2>9. Games on third-party platforms</h2>
+    <p>The Roblox game Frostfire Hollow is hosted on Roblox servers and belongs to LuckyNest. Roblox's Terms of Use and Community Standards apply to your use of Roblox, and to the game on Roblox. Find the group on Roblox: <a href="https://www.roblox.com/communities/15642695/LuckyNest">LuckyNest</a></p>
+    <p><strong>Minecraft mods.</strong> The mods are free of charge. They are published on the TXAO apps page, and on other platforms where the platform's rules allow it. Minecraft is a trademark of Mojang Studios, and these mods are not made by or endorsed by Mojang or Microsoft. Players must also follow Minecraft's own terms when using a mod.</p>
+    <p>We do not publish other games under these Terms.</p>
+  </section>
+  <section id="s10"><h2>10. Warranties and liability</h2>
+    <p>The Services are provided "as is" and "as available". We do not promise uninterrupted or error-free operation. The sync server you run is your responsibility, and backups are provided as they are, with no guarantee.</p>
+    <p>To the extent the law allows, we are not liable for lost data, sync failures or other indirect loss, including loss caused by a lost password or recovery code. We are liable without limit for intent, gross negligence, injury to life, body or health, and wherever the law makes liability mandatory.</p>
+    <p>Nothing in these Terms limits your mandatory rights as a consumer under EU or Austrian law.</p>
+  </section>
+  <section id="s11"><h2>11. Termination</h2>
+    <p>You can stop using a Service and delete your account at any time (section 4).</p>
+    <p>If you break these Terms or the law, we may suspend or permanently close your account. Permanent closure can also block the e-mail address and username from being used again.</p>
+  </section>
+  <section id="s12"><h2>12. Changes to these Terms</h2>
+    <p>We may change these Terms. For a material change, we will show the new version in the Service when you next sign in, and send it by email to the address on your account, at least 14 days before it takes effect.</p>
+    <p>Minor changes, such as corrections, may take effect when posted. Each version has a date and a version number.</p>
+    <p>After the 14-day notice period, you must accept a material change to keep signing in to the account service. If you do not accept, you can no longer sign in, and you may close your account at any time (section 4). Data on your own sync server is not affected by this.</p>
+  </section>
+  <section id="s13"><h2>13. Governing law and disputes</h2>
+    <p>These Terms are governed by Austrian law, without its conflict-of-law rules. If you are a consumer, the mandatory consumer protection of the country where you live still applies, and nothing in these Terms takes it away.</p>
+    <p>If you have a complaint, please contact us first using the details in <a href="#s15">section 15</a>. We will try to settle it by agreement.</p>
+    <p>If we cannot settle it, the courts in Austria have jurisdiction. If you are a consumer in the EU, you may also bring a claim in the courts of your own country.</p>
+  </section>
+  <section id="s14"><h2>14. General</h2>
+    <p>If a court finds part of these Terms invalid, the rest stays in force.</p>
+    <p>These Terms and the Privacy Policy are the entire agreement between you and us about the Services.</p>
+    <p>If we do not enforce a right at one time, we do not give it up. We can still enforce it later.</p>
+    <p>We may transfer the Services, and these Terms, to another person or company, for example if the project is sold. We will tell you if this happens. Accounts are personal and cannot be transferred by users, with one exception: in the event of a user's death or severe disability, the account may be handed over, with consent, to a trusted person who manages it for them.</p>
+    <p>These Terms are written in English.</p>
+  </section>
+  <section id="s15"><h2>15. Contact</h2>
+    <p>Niklas Außerwöger, Im Holzgrund 39, 4048 Puchenau, Austria.</p>
+    <p>Email: <a href="mailto:mail@txao.eu">mail@txao.eu</a></p>
+    <p>WhatsApp: <a href="https://wa.me/436776141590">wa.me/436776141590</a>. WhatsApp's own terms and privacy policy apply when you message us there.</p>
+    <p>Telegram: <a href="https://t.me/TXAODEV">@TXAODEV</a>. Telegram's own terms and privacy policy apply when you message us there.</p>
+  </section>
+</div>
+</div>
+</main>
+<footer>&copy; 2026 pr0jectz3ro</footer>
 </body>
 </html>
